@@ -1,9 +1,7 @@
 
+# Pilgrimfy
 
 ![header](https://user-images.githubusercontent.com/73068658/196724245-a8aff71c-3ed4-4a14-a5bb-c2e3db24965c.png)
-
-
-# Pilgrimfy
 
 ## Descripción
 
