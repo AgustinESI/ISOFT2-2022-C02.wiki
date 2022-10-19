@@ -3,14 +3,14 @@
 
 Siguiendo los modelos ISO identificaremos las características del modelo aplicadas u obligatoriamente a aplicar, en la aplicación
 
-# COMPATIBILIDAD
+# Compatibilidad
 
-# USABILIDAD
+# Usabilidad
 
-# FIABILIDAD
+# Fiabilidad
 
-# SEGURIDAD
+# Seguridad
 
-# MANTENIBILIDAD
+# Mantenibilidad
 
-# PORTABILIDAD
+# Portabilidad
