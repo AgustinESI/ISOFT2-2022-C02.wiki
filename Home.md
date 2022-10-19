@@ -12,4 +12,6 @@ Bienvenidos al grupo ISOFT2-2022-C02, los integrantes del grupo somos:
 
 ## Descripción
 
+El sistema está basado en la gestión de soporte al peregrino durante el Camino de Santiago.
+
 ### Titulo 3
