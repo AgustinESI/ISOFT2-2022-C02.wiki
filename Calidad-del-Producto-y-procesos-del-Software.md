@@ -14,3 +14,11 @@ Siguiendo los modelos ISO identificaremos las características del modelo aplica
 # Mantenibilidad
 
 # Portabilidad
+
+
+
+
+
+
+***
+daniel machuca arhcidona
