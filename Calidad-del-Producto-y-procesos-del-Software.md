@@ -1,3 +1,1 @@
-
-
-#ADECUACION FUNCIONAL 
+Siguiendo los modelos iso identificamos las  características del modelo aplicadas u obligatoriamente a aplicar, en la aplicación
