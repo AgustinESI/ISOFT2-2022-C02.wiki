@@ -5,7 +5,14 @@
 
 # Pilgrimfy
 
-Bienvenidos al grupo ISOFT2-2022-C02, los integrantes del grupo somos:
+## Descripción
+
+A petición de antiguos alumnos de Ingeniería del Software 2, se ha creado el proyecto llamado **Pilgrimfy**, que viene a ser un sistema basado en la **gestión de soporte al peregrino** durante el Camino de Santiago.
+Con Pilgrimfy, se pretende que los peregrinos puedan tener acceso a varios recursos necesarios durante la realización del camino (sitios para comer, albergues...).
+
+## ¿Quienes somos?
+
+Grupo de desarrolladores de ISO 2 que conforman el equipo C02:
 
 * Agustín Sánchez Martín (Agustin.Sanchez9@alu.uclm.es)
 * Enrique Sánchez-Migallón Ochoa (enrique.sanchez9@alu.uclm.es)
@@ -14,10 +21,9 @@ Bienvenidos al grupo ISOFT2-2022-C02, los integrantes del grupo somos:
 * Eduardo Yergas Amelkin (eduardo.yergas@alu.uclm.es)
 * Laurentiu Gheorghe Zlatar (laurentiugheorghe.zlatar@alu.uclm.es)
 
-## Descripción
+## Diario de grupo
 
-A petición de antiguos alumnos de Ingeniería del Software 2, se ha creado el proyecto llamado **Pilgrimfy**, que viene a ser un sistema basado en la **gestión de soporte al peregrino** durante el Camino de Santiago.
-Con Pilgrimfy, se pretende que los peregrinos puedan tener acceso a varios recursos necesarios durante la realización del camino (sitios para comer, albergues...).
+Este módulo contendrá el [Diario de grupo](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/1.-Diario-de-Grupo) donde se resumen todos los detalles ocurridos durante el proyecto ordenados de forma temporal.
 
 ``` java
 public class Main {
