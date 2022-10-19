@@ -1,4 +1,8 @@
 
+
+![header](https://user-images.githubusercontent.com/73068658/196724245-a8aff71c-3ed4-4a14-a5bb-c2e3db24965c.png)
+
+
 # Pilgrimfy
 
 Bienvenidos al grupo ISOFT2-2022-C02, los integrantes del grupo somos:
@@ -12,7 +16,9 @@ Bienvenidos al grupo ISOFT2-2022-C02, los integrantes del grupo somos:
 
 ## Descripción
 
-El sistema está basado en la gestión de soporte al peregrino durante el Camino de Santiago.
+A petición de antiguos alumnos de Ingeniería del Software 2, se ha creado el proyecto llamado **Pilgrimfy**, que viene a ser un sistema basado en la **gestión de soporte al peregrino** durante el Camino de Santiago.
+Con Pilgrimfy, se pretende que los peregrinos puedan tener acceso a varios recursos necesarios durante la realización del camino (sitios para comer, albergues...).
 
-### Titulo 3
+
+
 
