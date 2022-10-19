@@ -16,9 +16,3 @@ Siguiendo los modelos ISO identificaremos las características del modelo aplica
 # Portabilidad
 
 
-
-
-
-
-***
-Daniel Machuca Archidona
