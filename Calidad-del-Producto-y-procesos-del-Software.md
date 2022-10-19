@@ -1,4 +1,4 @@
 
-# Introduccion
+# Introducción
 
-Siguiendo los modelos iso identificaremos las características del modelo aplicadas u obligatoriamente a aplicar, en la aplicación
+Siguiendo los modelos ISO identificaremos las características del modelo aplicadas u obligatoriamente a aplicar, en la aplicación
