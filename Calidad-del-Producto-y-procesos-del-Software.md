@@ -21,4 +21,4 @@ Siguiendo los modelos ISO identificaremos las características del modelo aplica
 
 
 ***
-daniel machuca arhcidona
+Daniel Machuca Archidona
