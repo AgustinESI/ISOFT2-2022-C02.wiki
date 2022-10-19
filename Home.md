@@ -19,7 +19,7 @@ Bienvenidos al grupo ISOFT2-2022-C02, los integrantes del grupo somos:
 A petición de antiguos alumnos de Ingeniería del Software 2, se ha creado el proyecto llamado **Pilgrimfy**, que viene a ser un sistema basado en la **gestión de soporte al peregrino** durante el Camino de Santiago.
 Con Pilgrimfy, se pretende que los peregrinos puedan tener acceso a varios recursos necesarios durante la realización del camino (sitios para comer, albergues...).
 
-`
+``` java
 public class Main {
   int x = 5;
 
@@ -28,7 +28,7 @@ public class Main {
     System.out.println(myObj.x);
   }
 }
-`
+```
 
 
 
