@@ -42,16 +42,6 @@ Este módulo albergará todas las actas de las reuniones que vayamos realizando.
 
 Este módulo tendrá la sucesión de todos los cambios en la planificación, a lo largo del desarrollo del proyecto.
 
-``` java
-public class Main {
-  int x = 5;
-
-  public static void main(String[] args) {
-    Main myObj = new Main();
-    System.out.println(myObj.x);
-  }
-}
-```
 
 
 
