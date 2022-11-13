@@ -11,7 +11,7 @@ Con Pilgrimfy, se pretende que los peregrinos puedan tener acceso a varios recur
 ## Información
 
 Toda la documentación relacionada con el trabajo, así como las actas, diagramas... quedarán almacenados en un repositorio de OneDrive. El enlace para acceder al mismo es el siguiente: 
-[Carpeta](https://pruebasaluuclm-my.sharepoint.com/personal/carlos_ordono_alu_uclm_es/_layouts/15/onedrive.aspx?id=%2Fsites%2FTrabajoISO2%2FDocumentos%20compartidos&listurl=https%3A%2F%2Fpruebasaluuclm%2Esharepoint%2Ecom%2Fsites%2FTrabajoISO2%2FDocumentos%20compartidos)
+[Carpeta](https://pruebasaluuclm.sharepoint.com/:f:/s/TrabajoISO2/ElluGPn2BbpPmkQQV4eGU0YBgqFegDGBI_i-7UBYDW0iKQ?e=ekXGI9)
 
 ## ¿Quienes somos?
 
@@ -31,8 +31,6 @@ Aquí podremos encontrar, con minucioso detalle, todo el trabajo realizado duran
 ### [1. Diario de grupo](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/1.-Diario-de-Grupo)
 
 Este módulo contendrá el Diario de grupo donde se resumen todos los detalles ocurridos durante el proyecto ordenados de forma temporal. Se incluirán todas las decisiones importantes, así como, todos los problemas y sus soluciones, las tareas realizadas, roles asignados, entre otros. 
-
-Página realizada por: 
 
 ### [2. Actas de reunión](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/2.-Actas-de-reuni%C3%B3n)
 
