@@ -11,7 +11,7 @@ Con Pilgrimfy, se pretende que los peregrinos puedan tener acceso a varios recur
 ## Información
 
 Toda la documentación relacionada con el trabajo, así como las actas, diagramas... quedarán almacenados en un repositorio de OneDrive. El enlace para acceder al mismo es el siguiente: 
-[Carpeta](https://pruebasaluuclm.sharepoint.com/:f:/s/TrabajoISO2/ElluGPn2BbpPmkQQV4eGU0YBgqFegDGBI_i-7UBYDW0iKQ?e=ekXGI9)
+[Carpeta](https://pruebasaluuclm-my.sharepoint.com/personal/carlos_ordono_alu_uclm_es//_layouts/15/onedrive.aspx?login_hint=Carlos%2EOrdono%40alu%2Euclm%2Ees&id=%2Fsites%2FTrabajoISO2%2FDocumentos%20compartidos%2FArchivos%20Enlazados%20al%20GitHub&listurl=https%3A%2F%2Fpruebasaluuclm%2Esharepoint%2Ecom%2Fsites%2FTrabajoISO2%2FDocumentos%20compartidos&viewid=e21be110%2D9f70%2D4777%2Db1d8%2Ddc5b56d67376)
 
 ## ¿Quienes somos?
 
