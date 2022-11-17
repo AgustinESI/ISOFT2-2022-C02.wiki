@@ -4,9 +4,9 @@ Iteración 1
 En la primera iteración comenzaremos implementado nuestros requisitos de más alta prioridad. 
 Todos ellos son requisitos que pertenecen a los dueños del negocio, estos deben:
 
-- Añadir
-- Editar 
-- Borrar
+- Añadir negocios
+- Editar negocios
+- Borrar negocios
 - Mostrar información sobre sus negocios
 
 Todos estos requisitos hemos considerado que formaran parte de un único caso de eso, _GestionarInfoNegocio_
