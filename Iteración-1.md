@@ -4,7 +4,7 @@ Iteración 1
 
 `Laurentiu Zlatar` `Carlos Ordoño`
 
-En la primera iteración comenzaremos implementado nuestros requisitos de más alta prioridad. 
+En la primera iteración comenzaremos analizando nuestros requisitos de más alta prioridad. 
 Todos ellos son requisitos que pertenecen a los dueños del negocio, estos deben:
 
 - Añadir negocios
