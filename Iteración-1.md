@@ -17,9 +17,16 @@ Todos ellos son requisitos que pertenecen a los **dueños del negocio**, estos d
 
 `Laurentiu Zlatar` `Carlos Ordoño`
 
-Todos los requisitos obtenidos en la fase anterior hemos considerado que formaran parte de un único caso de eso, _GestionarInfoNegocio_
+Todos los requisitos obtenidos en la fase anterior hemos considerado que formaran parte de un único caso de uso, _GestionarInfoNegocio_
 
 ### Diagrama de casos de uso
 ![image](https://user-images.githubusercontent.com/114733463/202502774-97a42822-b141-4c8f-b21d-2723bee0092f.png)
 
+#  Diseño
 
+`Enrique Sánchez-Migallón` `Agustín Sánchez`
+
+Se ha creado un diagrama de clases implementando el caso de uso.
+
+### Diagrama de clases
+![Diagrama diseño it1](https://user-images.githubusercontent.com/72565772/204143730-7dd7a91c-b816-4ac2-a223-b191997217db.PNG)
