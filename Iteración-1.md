@@ -37,6 +37,7 @@ Se ha creado un diagrama de clases implementando el caso de uso.
 
 Se ha realizado la implementación de la iteración primera.
 
+```java
 package ISOFT2.ISOFT2_C02;
 
 public class Iteracion1 
@@ -46,3 +47,4 @@ public class Iteracion1
         System.out.println( "Iteracion 1" );
     }
 }
+```
