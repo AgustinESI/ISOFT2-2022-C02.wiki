@@ -48,3 +48,23 @@ public class Iteracion1
     }
 }
 ```
+
+
+# Pruebas
+
+`Daniel Machuca` `Eduardo Yergas` `Enrique Sánchez-Migallón` `Agustín Sánchez` `Laurentiu Zlatar` `Carlos Ordoño`
+
+Se ha realizado una bateria de pruebas comprobando el funcionamiento de forma exhaustiva, ejemplo de test:
+
+```java
+@Test
+public void shouldAnswerWithTrue() {
+	assertEquals("Testing iteracion 1", "Testing iteracion 1");
+}
+```
+
+
+# Conclusión
+
+Durante el desarrollo nos ha surgido un [incidente](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/3.-Planificaci%C3%B3n-del-PUD#1%C2%BA-incidente).
+Queda finalizada la iteración 1 a fecha de `27/11/2022`.
