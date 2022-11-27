@@ -30,3 +30,19 @@ Se ha creado un diagrama de clases implementando el caso de uso.
 
 ### Diagrama de clases
 ![Diagrama diseño it1](https://user-images.githubusercontent.com/72565772/204143730-7dd7a91c-b816-4ac2-a223-b191997217db.PNG)
+
+#  Implementación
+
+`Daniel Machuca` `Eduardo Yergas`
+
+Se ha realizado la implementación de la iteración primera.
+
+package ISOFT2.ISOFT2_C02;
+
+public class Iteracion1 
+{
+    public static void main( String[] args )
+    {
+        System.out.println( "Iteracion 1" );
+    }
+}
