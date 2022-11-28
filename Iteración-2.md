@@ -14,3 +14,5 @@ Contamos con dos requisitos, de dueños y de peregrinos. Hacen lo siguiente:
 # Análisis
 
 
+![CdU It2](https://user-images.githubusercontent.com/114938109/204315324-c7bf38e5-7497-4440-ac47-41f299408f6b.jpeg)
+
