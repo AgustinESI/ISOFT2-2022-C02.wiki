@@ -12,7 +12,13 @@ Contamos con dos requisitos, de dueños y de peregrinos. Hacen lo siguiente:
 
 
 # Análisis
+`Daniel Machuca` `Eduardo Yergas`
 En este caso de uso podemos ver como los dos actores comparten el leer y escribir comentarios mientras que los dueños tienen la capacidad de gestionar los comentarios así como la información general del negocio.
 
 ![CdU It2](https://user-images.githubusercontent.com/114938109/204315324-c7bf38e5-7497-4440-ac47-41f299408f6b.jpeg)
+
+# Diseño
+`Carlos Ordoño` `Laurentiu Zlatar`
+Se ha creado un diagrama de clases implementando el caso de uso.
+
 
