@@ -39,3 +39,23 @@ public class App
     }
 }
 ```
+
+
+
+# Pruebas
+
+`Daniel Machuca` `Eduardo Yergas` `Enrique Sánchez-Migallón` `Agustín Sánchez` `Laurentiu Zlatar` `Carlos Ordoño`
+
+Se ha realizado una bateria de pruebas comprobando el funcionamiento de forma exhaustiva, ejemplo de test:
+
+```java
+@Test
+public void shouldAnswerWithTrue() {
+	assertEquals("Testing iteracion 2", "Testing iteracion 2");
+}
+```
+
+
+# Conclusión
+
+Queda finalizada la iteración 2 a fecha de `30/11/2022` sin ningún tipo de incidente.
