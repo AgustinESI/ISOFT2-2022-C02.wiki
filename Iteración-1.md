@@ -1,6 +1,6 @@
 # Iteración 1 ![Version](https://img.shields.io/badge/%20📑Version:-0.0.1_SNAPSHOT-green)
 
-## Requisitos ![Version](https://img.shields.io/badge/%20📑Version:-0.0.1_SNAPSHOT-blue)
+## Requisitos ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT01:-0.0.1_SNAPSHOT-blue)
 
 `Laurentiu Zlatar` `Carlos Ordoño`
 
@@ -13,7 +13,7 @@ Todos ellos son requisitos que pertenecen a los **dueños del negocio**, estos d
 - Borrar negocios
 - Mostrar información sobre sus negocios
 
-##  Análisis ![Version](https://img.shields.io/badge/%20📑Version:-0.0.1_SNAPSHOT-blue)
+##  Análisis ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT01:-0.0.1_SNAPSHOT-blue)
 
 `Laurentiu Zlatar` `Carlos Ordoño`
 
@@ -22,7 +22,7 @@ Todos los requisitos obtenidos en la fase anterior hemos considerado que formara
 ### Diagrama de casos de uso
 ![image](https://user-images.githubusercontent.com/114733463/202502774-97a42822-b141-4c8f-b21d-2723bee0092f.png)
 
-##  Diseño ![Version](https://img.shields.io/badge/%20📑Version:-0.0.1_SNAPSHOT-blue)
+##  Diseño ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT01:-0.0.1_SNAPSHOT-blue)
 
 `Enrique Sánchez-Migallón` `Agustín Sánchez`
 
@@ -31,7 +31,7 @@ Se ha creado un diagrama de clases implementando el caso de uso.
 ### Diagrama de clases 
 ![Diagrama diseño it1](https://user-images.githubusercontent.com/72565772/204143730-7dd7a91c-b816-4ac2-a223-b191997217db.PNG)
 
-##  Implementación ![Version](https://img.shields.io/badge/%20📑Version:-0.0.1_SNAPSHOT-blue)
+##  Implementación ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT01:-0.0.1_SNAPSHOT-blue)
 
 `Daniel Machuca` `Eduardo Yergas`
 
@@ -50,7 +50,7 @@ public class Iteracion1
 ```
 
 
-## Pruebas ![Version](https://img.shields.io/badge/%20📑Version:-0.0.1_SNAPSHOT-blue)
+## Pruebas ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT01:-0.0.1_SNAPSHOT-blue)
 
 `Daniel Machuca` `Eduardo Yergas` `Enrique Sánchez-Migallón` `Agustín Sánchez` `Laurentiu Zlatar` `Carlos Ordoño`
 
