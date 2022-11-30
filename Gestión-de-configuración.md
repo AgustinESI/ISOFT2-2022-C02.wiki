@@ -35,6 +35,7 @@ La gestión del versionado se pretende seguir el siguiente diagrama (de forma id
 * Las ramas se crean una por [iteración](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/3.-Planificaci%C3%B3n-del-PUD) y una vez terminada la iteración se mergea a la rama principal. 
 * A la hora de hacer un merge es necesario que los _pull requests_ sean aceptados por `Agustín Sánchez`
 
+:warning: De forma detallada dentro de cada una de las [iteraciones](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/3.-Planificaci%C3%B3n-del-PUD) queda marcada la versión correspondiente, en verde la versión del producto, en azul la versión del submódulo perteneciente a la iteración en cuestión.
 
 ## Gestión de liberaciones/entregas de software
 
