@@ -25,4 +25,17 @@ Se ha creado un diagrama de clases implementando el caso de uso.
 
 ![Diseño It02](https://user-images.githubusercontent.com/72567913/204615802-970849ce-e56e-44e2-adc8-59f01440d44f.PNG)
 
+# Implementación
+`Enrique Sánchez-Migallón` `Agustín Sánchez`
 
+Se ha realizado la implementación de la iteración primera.
+
+``` java
+public class App 
+{
+    public static void main( String[] args )
+    {
+        System.out.println( "Implementacion de la iteracion2." );
+    }
+}
+```
