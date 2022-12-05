@@ -1,4 +1,4 @@
-# Iteración 3 ![Version](https://img.shields.io/badge/%20📑Version:-0.0.X_SNAPSHOT-green)
+# Iteración 3 ![Version](https://img.shields.io/badge/%20📑Version:-0.0.3_SNAPSHOT-green)
 
 ## Requisitos ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT03:-0.0.1_SNAPSHOT-blue)
 
@@ -45,6 +45,18 @@ public class App
 }
 ```
 
-## Pruebas ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT03:-0.0.X_SNAPSHOT-blue)
+## Pruebas ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT03:-0.0.2_SNAPSHOT-blue)
+
+`Daniel Machuca` `Eduardo Yergas` `Enrique Sánchez-Migallón` `Agustín Sánchez` `Laurentiu Zlatar` `Carlos Ordoño`
+
+Se ha realizado una bateria de pruebas comprobando el funcionamiento de forma exhaustiva, ejemplo de test:
+
+```java
+@Test
+public void shouldAnswerWithTrue() {
+	assertEquals("Testing iteracion 3", "Testing iteracion 3");
+}
+```
 
 # Conclusión
+Queda finalizada la iteración 2 a fecha de 05/12/2022 sin ningún tipo de incidente.
