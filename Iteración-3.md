@@ -31,6 +31,19 @@ Se ha creado un diagrama de clases implementando el caso de uso dado
 
 
 ## Implementación ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT03:-0.0.X_SNAPSHOT-blue)
+`Carlos Ordoño` `Laurentiu Zlatar`
+
+Se ha realizado la implementación de la iteración primera.
+
+``` java
+public class App 
+{
+    public static void main( String[] args )
+    {
+        System.out.println( "Iteración 3" );
+    }
+}
+```
 
 ## Pruebas ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT03:-0.0.X_SNAPSHOT-blue)
 
