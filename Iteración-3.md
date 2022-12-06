@@ -19,7 +19,7 @@ Todos los requisitos obtenidos en la fase anterior hemos considerado que formara
 
 ![Casos de Uso it3](https://user-images.githubusercontent.com/72565772/205085152-67c1bf48-8443-469e-9cfd-6a9403ef8f62.PNG)
 
-## Diseño ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT03:-0.0.X_SNAPSHOT-blue)
+## Diseño ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT03:-0.0.1_SNAPSHOT-blue)
 
 `Daniel Machuca` `Eduardo Yergas`
 
@@ -30,7 +30,7 @@ Se ha creado un diagrama de clases implementando el caso de uso dado
 
 
 
-## Implementación ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT03:-0.0.X_SNAPSHOT-blue)
+## Implementación ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT03:-0.0.1_SNAPSHOT-blue)
 `Carlos Ordoño` `Laurentiu Zlatar`
 
 Se ha realizado la implementación de la iteración primera.
