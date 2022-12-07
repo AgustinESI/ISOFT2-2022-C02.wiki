@@ -59,4 +59,4 @@ public void shouldAnswerWithTrue() {
 ```
 
 # Conclusión
-Queda finalizada la iteración 2 a fecha de 05/12/2022 sin ningún tipo de incidente.
+Queda finalizada la iteración 3 a fecha de 05/12/2022 sin ningún tipo de incidente.
