@@ -21,6 +21,11 @@ Todos los requisitos obtenidos en la fase anterior hemos considerado que formara
 ![Caso de uso IT 04](https://user-images.githubusercontent.com/72567913/206131813-fe6c4e75-92d1-4aee-9bef-9ccc83ca5e64.PNG)
 
 ## Diseño ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT04:-0.0.1_SNAPSHOT-blue)
+`Enrique Sánchez-Migallón` `Agustín Sánchez`
+
+Se ha creado un diagrama de clases implementando el caso de uso dado
+
+![diseño it4](https://user-images.githubusercontent.com/72565772/206259306-015a67c5-4047-4c6e-9b3f-611533b4f0c1.PNG)
 
 ## Implementación ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT04:-0.0.1_SNAPSHOT-blue)
 
