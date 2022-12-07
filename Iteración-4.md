@@ -2,7 +2,23 @@
 
 ## Requisitos ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT04:-0.0.1_SNAPSHOT-blue)
 
+`Carlos Ordoño` `Laurentiu Zlatar`
+
+En la cuarta iteración analizaremos también los requisitos de prioridad alta.
+
+Todos ellos son requisitos que pertenecen a los **peregrinos**, estos deben:
+
+- Mostrar información de los distintos caminos.
+- Buscar un recurso específico cercano a su posición actual, o bien en un punto específico del destino.
+- Mostrar información sobre la etapa en curso y sobre las etapas restantes.
+
 ##  Análisis ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT04:-0.0.1_SNAPSHOT-blue)
+
+`Carlos Ordoño` `Laurentiu Zlatar`
+
+Todos los requisitos obtenidos en la fase anterior hemos considerado que formaran parte de un único caso de uso, _MostrarInformacionSobreLaEtapa_.
+
+![Caso de uso IT 04](https://user-images.githubusercontent.com/72567913/206131813-fe6c4e75-92d1-4aee-9bef-9ccc83ca5e64.PNG)
 
 ## Diseño ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT04:-0.0.1_SNAPSHOT-blue)
 
