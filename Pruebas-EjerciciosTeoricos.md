@@ -1,7 +1,0 @@
-# EJERCICIO 1
-
-# EJERCICIO 2
-
-https://github.com/AgustinESI/ISOFT2-2022-ET.02
-
-# EJERCICIO 3
