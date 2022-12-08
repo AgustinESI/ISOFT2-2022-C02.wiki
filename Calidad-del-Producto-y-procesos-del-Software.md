@@ -3,6 +3,8 @@
 
 Siguiendo los modelos ISO identificaremos las características del modelo aplicadas para una mejora de la calidad de nuestro producto.
 
+![smq](https://user-images.githubusercontent.com/115093834/206419624-2ce2a36d-2022-4ac6-b906-4f9e605629c5.png)
+
 # Usabilidad
 
 La usabilidad es una de las características importantes en el proyecto, ya que nuestros clientes tienen que poder hacer un buen uso de la aplicación, sin muchas dificultades. Nuestra aplicación deberá tener interfaces accesibles, es decir, un buen desarrollo de interfaces hará que el usuario se sienta más cómodo a la hora de utilizar el sistema usando diferentes tipos de estándares de diseño. Para facilitar el uso del sistema, también construiremos interfaces consistentes, diálogos uniformes, haciendo así que las opciones y la funcionalidad del sistema sea accesible para el usuario.
