@@ -33,7 +33,7 @@ Se ha creado un diagrama de clases implementando el caso de uso dado
 ## Implementación ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT03:-0.0.1_SNAPSHOT-blue)
 `Carlos Ordoño` `Laurentiu Zlatar`
 
-Se ha realizado la implementación de la iteración primera.
+Se ha realizado la implementación de la iteración tercera.
 
 ``` java
 public class App 
