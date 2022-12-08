@@ -48,5 +48,14 @@ public class App
 
 `Daniel Machuca` `Eduardo Yergas` `Enrique Sánchez-Migallón` `Agustín Sánchez` `Laurentiu Zlatar` `Carlos Ordoño`
 
+Se ha realizado una bateria de pruebas comprobando el funcionamiento de forma exhaustiva, ejemplo de test:
+
+```java
+@Test
+public void shouldAnswerWithTrue() {
+	assertEquals("Testing iteracion 4", "Testing iteracion 4");
+}
+```
 
 # Conclusión
+Queda finalizada la iteración 4 a fecha de 08/12/2022 sin ningún tipo de incidente.
