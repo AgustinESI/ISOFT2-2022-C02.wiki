@@ -25,6 +25,13 @@ Todos los requisitos obtenidos en la fase anterior hemos considerado que formara
 
 ## Diseño ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT05:-0.0.1_SNAPSHOT-blue)
 
+`Carlos Ordoño` `Laurentiu Zlatar`
+
+Se ha creado un diagrama de clases implementando el caso de uso dado
+
+![image](https://user-images.githubusercontent.com/114733463/207018228-5a789e30-978e-4b1f-b69e-aa5955a0e6f0.png)
+
+
 ## Implementación ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT05:-0.0.1_SNAPSHOT-blue)
 
 ## Pruebas ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT05:-0.0.2_SNAPSHOT-blue)
