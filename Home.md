@@ -13,7 +13,7 @@ Con Pilgrimfy, se pretende que los peregrinos puedan tener acceso a varios recur
 Toda la documentación relacionada con el trabajo, así como las actas, diagramas... quedarán almacenados en un repositorio de OneDrive. El enlace para acceder al mismo es el siguiente: 
 [Carpeta](https://pruebasaluuclm.sharepoint.com/:f:/s/TrabajoISO2/EkTcgTXAVfxIl3pVFE0xA3oBnmwaOqej54WEzTaljXCfMw?e=8HUIty)
 
-## ¿Quienes somos?
+## ¿Quiénes somos?
 
 Grupo de desarrolladores de ISO 2 que conforman el equipo C02:
 
@@ -40,7 +40,23 @@ Este módulo albergará todas las actas de las reuniones que vayamos realizando.
 
 Este módulo tendrá la sucesión de todos los cambios en la planificación, a lo largo del desarrollo del proyecto.
 
+### [4. Casos de uso](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/4.-Casos-de-uso)
 
+Este módulo tendrá la explicación detallada de los casos de uso elegidos en función de los requisitos analizados.
 
+### [Calidad del Producto y procesos del Software](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Calidad-del-Producto-y-procesos-del-Software)
 
+Este módulo tendrá la explicación detallada de la características de calidad elegidas para detallar en este proyecto.
+
+### [Gestión de configuración](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Gestión-de-configuración)
+
+Este módulo tendrá las explicación detallada de los pasos que hemos seguido para la correcta gestión de la configuración, según lo aprendido y consultado en clase.
+
+### ITERACIONES
+En este apartado podremos acceder fácilmente a las diferentes iteraciones realizadas durante todo el proyecto.
+#### [ITERACIÓN 1](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Iteración-1)
+#### [ITERACIÓN 2](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Iteración-2)
+#### [ITERACIÓN 3](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Iteración-3)
+#### [ITERACIÓN 4](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Iteración-4)
+#### [ITERACIÓN 5](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Iteración-5)
 
