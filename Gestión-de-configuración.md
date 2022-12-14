@@ -52,17 +52,19 @@ Nos ha surgido un problema que no llegamos a entender:
 
 * Cuando importamos el proyecto clonando la URL que nos proporciona GitHub nos aparece únicamente los submodulos que hemos creado cada uno:
 ![image](https://user-images.githubusercontent.com/73068658/207657351-6146c7c4-46ad-440b-ad49-0be3d89ab6a6.png)
-* Pese a no aparecer los submódulos, aceptamos la importamos, de modo que nos aparecen las carpetas de los otros submódulos pero no son reconocidos como proyectos si no como carpetas.
-![image](https://user-images.githubusercontent.com/73068658/207657834-05a2961a-f0d9-4516-9f79-d45a6854e806.png)
+* Pese a no aparecer los submódulos, aceptamos e importamos, de modo que nos aparecen las carpetas de todos los submódulos.
 
-Los submódulos `ISOFT2-C02-IT02` y `ISOFT2-C02-IT05` no aparecen como proyectos, todos han sido creados siguiendo la documentación suministrada a través del campus. Se ha llegado a la conclusión que únicamente funcionan los módulos que ha creado una persona.
-* Si tratamos de compilar por linea de comandos obtenemos el siguiente resultado:
+![image](https://user-images.githubusercontent.com/73068658/207671386-68c06157-2d80-42e5-b2ac-6bdc1c3e70b1.png)
+
+Los submódulos `ISOFT2-C02-IT02` y `ISOFT2-C02-IT05` no aparecen como proyectos, pero si como carpetas (por alguna razón los proyectos no están en el build path). 
+Todos han sido creados siguiendo la documentación suministrada a través del campus (creando un nuevo módulo con el arquetipo `maven-archetype-quickstart`). Se ha llegado a la conclusión que únicamente funcionan los módulos que ha creado uno mismo.
+* Si tratamos de compilar por línea de comandos obtenemos el siguiente resultado:
 ![image](https://user-images.githubusercontent.com/73068658/207658619-66b438bc-e23c-4035-a762-48a7df971bb1.png)
 
 ### Solución 1
 Para resolver este problema se ha hablado con `Fernando Gualo` se procede a crear una rama de [hotfix](https://github.com/AgustinESI/ISOFT2-2022-C02/tree/hotfix) donde se borren los submódulos problemáticos y que sea una única persona la que tenga en funcionamiento todos los apartados para así poder realizar las pruebas de mantenimiento.
 
-Una vez eliminado se crea el compila correctamente:
+Una vez eliminados, el proyecto tiene la capacidad de compilar correctamente:
 
 ![image](https://user-images.githubusercontent.com/73068658/207670979-a47edd9e-1989-4312-a1dc-cd0cfa750a52.png)
 
