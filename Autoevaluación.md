@@ -6,6 +6,8 @@ En este apartado se comentará la experiencia a nivel de grupo y a nivel individ
 
 ## Trazabilidad
 
+## Experiencia
+
 # Individual
 
 ## Nota personal
