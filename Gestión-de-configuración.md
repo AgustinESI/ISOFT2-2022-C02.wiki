@@ -47,7 +47,7 @@ El proceso por el cual el software será entregado al cliente se realizará de l
 
 ## Problemas
 
-## Problema 1
+### Problema 1
 Nos ha surgido un problema que no llegamos a entender:
 
 * Cuando importamos el proyecto clonando la URL que nos proporciona GitHub nos aparece únicamente los submodulos que hemos creado cada uno:
@@ -61,3 +61,8 @@ Los submódulos `ISOFT2-C02-IT02` y `ISOFT2-C02-IT05` no aparecen como proyectos
 
 ### Solución 1
 Para resolver este problema se ha hablado con `Fernando Gualo` se procede a crear una rama de [hotfix](https://github.com/AgustinESI/ISOFT2-2022-C02/tree/hotfix) donde se borren los submódulos problemáticos y que sea una única persona la que tenga en funcionamiento todos los apartados para así poder realizar las pruebas de mantenimiento.
+
+Una vez eliminado se crea el compila correctamente:
+
+![image](https://user-images.githubusercontent.com/73068658/207670979-a47edd9e-1989-4312-a1dc-cd0cfa750a52.png)
+
