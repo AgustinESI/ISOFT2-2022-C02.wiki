@@ -59,4 +59,5 @@ En este apartado podremos acceder fácilmente a las diferentes iteraciones reali
 * [ITERACIÓN 3](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Iteración-3)
 * [ITERACIÓN 4](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Iteración-4)
 * [ITERACIÓN 5](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Iteración-5)
+* [ITERACIÓN 6](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Iteración-6)
 
