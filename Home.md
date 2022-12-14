@@ -54,9 +54,9 @@ Este módulo tendrá las explicación detallada de los pasos que hemos seguido p
 
 ### ITERACIONES
 En este apartado podremos acceder fácilmente a las diferentes iteraciones realizadas durante todo el proyecto.
-#### [ITERACIÓN 1](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Iteración-1)
-#### [ITERACIÓN 2](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Iteración-2)
-#### [ITERACIÓN 3](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Iteración-3)
-#### [ITERACIÓN 4](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Iteración-4)
-#### [ITERACIÓN 5](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Iteración-5)
+* [ITERACIÓN 1](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Iteración-1)
+* [ITERACIÓN 2](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Iteración-2)
+* [ITERACIÓN 3](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Iteración-3)
+* [ITERACIÓN 4](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Iteración-4)
+* [ITERACIÓN 5](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Iteración-5)
 
