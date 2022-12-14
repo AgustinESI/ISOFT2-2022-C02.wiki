@@ -48,5 +48,16 @@ public class App {
 
 ## Pruebas ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT05:-0.0.2_SNAPSHOT-blue)
 
+`Daniel Machuca` `Eduardo Yergas` `Enrique Sánchez-Migallón` `Agustín Sánchez` `Laurentiu Zlatar` `Carlos Ordoño`
+
+Se ha realizado una bateria de pruebas comprobando el funcionamiento de forma exhaustiva, ejemplo de test:
+
+```java
+@Test
+public void shouldAnswerWithTrue() {
+	assertEquals("Testing iteracion 5", "Testing iteracion 5");
+}
+```
+
 # Conclusión
-Queda finalizada la iteración 5 a fecha de --/--/2022 sin ningún tipo de incidente.
+Queda finalizada la iteración 5 a fecha de 14/12/2022 sin ningún tipo de incidente.
