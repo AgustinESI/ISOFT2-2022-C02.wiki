@@ -4,22 +4,68 @@ En este apartado se comentará la experiencia a nivel de grupo y a nivel individ
 
 ## Nota (Justificación)
 
+Tras una conversación con todo los participantes del grupo se ha llegado a la conclusión que la nota que deberíamos obtener es de `XX`, porque pensamos que el nivel y calidad de trabajo es muy alto, y esto se demuestra con la gran trazabilidad que tenemos, la cantidad de documentación clara y bien estructurada.
+
 ## Trazabilidad
+
+### Requisitos
+En primer lugar se identificaron de forma inicial los [requisitos](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/3.-Planificaci%C3%B3n-del-PUD), partiendo de aquí para explicar la trazabilidad tomaremos los siguientes requisitos:
+* Peregrinos: Mostrar información de los distintos caminos
+* Peregrinos: Buscar un recurso específico cercano a su posición actual, o bien en un punto específico del destino
+* Peregrinos: Mostrar información sobre la etapa en curso y sobre las etapas restantes
+
+### Casos de uso
+Estos requisitos vienen están agrupados en [casos de uso](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/4.-Casos-de-uso), en la segunda tabla se puede observar que requisito a que caso de uso corresponden, en este caso **5º CdU: Peregrinos, planificacion y documentacion de la ruta**, que a su vez en la primera tabla se puede observar la prioridad que tiene dicho caso de uso.
+
+### Planificación (PUD)
+La planificación de horas viene dada por las diferentes fases RADI (Requisitos, Análisis, Diseño, Implementación y Pruebas) y la distribución de trabajo en personal se puede observar en la siguiente [tabla](https://pruebasaluuclm.sharepoint.com/sites/TrabajoISO2/Documentos%20compartidos/Forms/AllItems.aspx?id=%2Fsites%2FTrabajoISO2%2FDocumentos%20compartidos%2FArchivos%20Enlazados%20al%20GitHub%2FPUD%2Ftabla1%2Epdf&parent=%2Fsites%2FTrabajoISO2%2FDocumentos%20compartidos%2FArchivos%20Enlazados%20al%20GitHub%2FPUD&p=true&ga=1).
+
+### Iteración
+Por cada una de las iteraciones se crea una página donde viene explicada de forma detallada cada uno de los cambios/desarrollos que se han realizado, tanto de diseño como de código. En la parte superior se índica la _versión del sistema_<sub>1</sub>, también por cada una de las fases se muestra la _versión del módulo_<sub>2</sub> creada en esa iteración.
+
+1. ![Version](https://img.shields.io/badge/%20📑Version:-0.0.4_SNAPSHOT-green)
+1. ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT04:-0.0.2_SNAPSHOT-blue)
+
+### Issues
+A la vez que se crea una página por iteración para documentar, se crea las necesarias para cada una de las fases:
+1. Fase de [requisitos](https://github.com/AgustinESI/ISOFT2-2022-C02/issues/20)
+1. Fase de [análisis](https://github.com/AgustinESI/ISOFT2-2022-C02/issues/21)
+1. Fase de [diseño](https://github.com/AgustinESI/ISOFT2-2022-C02/issues/22)
+1. Fase de [implementación](https://github.com/AgustinESI/ISOFT2-2022-C02/issues/23)
+1. Fase de [pruebas](https://github.com/AgustinESI/ISOFT2-2022-C02/issues/24)
+
+Estas issues son ejecutadas y cerradas el día correspondiente según la planificación obtenida en el [PUD](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/3.-Planificaci%C3%B3n-del-PUD), a su vez cuando se realiza un commit donde se referencia a la issue de forma que se puede saber que se ha cambiado en cada issue y en cada momento:
+<p align="center">
+<img src="https://user-images.githubusercontent.com/73068658/208182340-c5954255-e486-4d1f-b5fa-f2ab8bd2e2be.png" width="640" height="364"/>
+</p>
+
+En el comentario de la issue se enlaza a la fase que corresponde, que a su vez se encuentra en la página de la iteración, en este caso en la [iteración 4](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Iteraci%C3%B3n-4). 
+
+### Código
+Para la implementación y pruebas es necesario la generación de código, para ello se crea una rama por iteración en este caso tiene el nombre de [IT-04](https://github.com/AgustinESI/ISOFT2-2022-C02/tree/IT-04). La forma en la que se implementan las versiones y se gestionan las ramas viene definida en el siguiente [enlace](https://github.com/AgustinESI/ISOFT2-2022-C02/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n#branching--versioning).
+
+Tras haber terminado el desarrollo del módulo y haber creado la batería de pruebas, se procede a `mergear` con la rama `main` para ello uno de los integrantes del grupo crea un `Pull request` ([Pull request para la iteracion 4](https://github.com/AgustinESI/ISOFT2-2022-C02/pull/25)), donde se puede visualizar todos los respectivos `commits` de la iteración en cuestión. Estos `Pull request` siempre son aceptados por Agustín Sánchez (coordinador del grupo)
 
 ## Experiencia
 
 # Individual
-
+Opinión personal del laboratorio.
 ## Nota personal
 
 ### Agustín Sánchez Martín
 
+El laboratorio se hace un poco tedioso, no resulta difícil si se tiene conocimiento de lo que se hace y si hay interés. Las horas necesarias para el desarrollo en comparación con otras asignaturas es muy muy alto pero a diferencia de otros, éste es uno de los más útiles, porque muestra como se debería de trabajar en el día a día de una empresa. 
+
+Lo que me ha dado entender este laboratorio es como se deberían realizar las cosas, pero entiendo que esto es más aplicable para un proyecto que se acaba de iniciar, para proyectos que llevan años creados en los que probablemente trabajemos apagando fuegos, me cuesta ver como se puede aplicar esta metodología de trabajo. Pese a todo en computo global la opinión del laboratorio es positiva.
+
+***
+
 ### Enrique Sánchez-Migallón Ochoa
-
+***
 ### Carlos Ordoño Moraleda
-
+***
 ### Daniel Machuca Archidona
-
+***
 ### Eduardo Yergas Amelkin
-
+***
 ### Laurentiu Gheorghe Zlatar
