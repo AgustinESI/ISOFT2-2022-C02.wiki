@@ -56,7 +56,7 @@ Opinión personal del laboratorio.
 
 El laboratorio se hace un poco tedioso, no resulta difícil si se tiene conocimiento de lo que se hace y si hay interés. Las horas necesarias para el desarrollo en comparación con otras asignaturas es muy muy alto pero a diferencia de otros, éste es uno de los más útiles, porque muestra como se debería de trabajar en el día a día de una empresa. 
 
-Lo que me ha dado entender este laboratorio es como se deberían realizar las cosas, pero entiendo que esto es más aplicable para un proyecto que se acaba de iniciar, para proyectos que llevan años creados en los que probablemente trabajemos apagando fuegos, me cuesta ver como se puede aplicar esta metodología de trabajo. Pese a todo en computo global la opinión del laboratorio es positiva.
+Lo que me ha dado entender este laboratorio es como se deberían realizar las cosas, pero entiendo que esto es más aplicable para un proyecto que se acaba de iniciar, para proyectos que llevan años creados en los que probablemente trabajemos apagando fuegos, me cuesta ver como se puede aplicar esta metodología de trabajo. Pese a todo en computo global la opinión del laboratorio es positiva, aunque solo he aprendido el procedimiento, al llevar 5 años trabajando en el sector se como se debe documentar en la wiki, se como se debe realizar la gestión de ramas, como se debe hacer uso de git y maven.
 
 ***
 
