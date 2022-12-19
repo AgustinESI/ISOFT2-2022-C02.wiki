@@ -20,6 +20,13 @@ El requisito obtenido en la fase anterior hemos considerado que formara parte de
 
 ## Diseño ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT06:-0.0.1_SNAPSHOT-blue)
 
+`Daniel Machuca` `Eduardo Yergas`
+
+Diseño del diagrama de clases de la iteración 6, que cubre el requisito número 3
+
+![imagen](https://user-images.githubusercontent.com/115093834/208404548-5d39876a-b4f6-4e05-8f0d-e8b237078798.png)
+
+
 ## Implementación ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT06:-0.0.1_SNAPSHOT-blue)
 
 ## Pruebas ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT06:-0.0.2_SNAPSHOT-blue)
