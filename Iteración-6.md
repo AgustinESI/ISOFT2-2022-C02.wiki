@@ -28,6 +28,19 @@ Diseño del diagrama de clases de la iteración 6, que cubre el requisito númer
 
 
 ## Implementación ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT06:-0.0.1_SNAPSHOT-blue)
+`Carlos Ordoño` `Laurentiu Zlatar`
+
+Se ha realizado la implementación de la sexta iteración.
+
+``` java
+public class App 
+{
+    public static void main( String[] args )
+    {
+    	System.out.println( "Implementacion de la iteracion 6" );
+    }
+}
+```
 
 ## Pruebas ![Version](https://img.shields.io/badge/%20📑ISOFT2_C02_IT06:-0.0.2_SNAPSHOT-blue)
 
