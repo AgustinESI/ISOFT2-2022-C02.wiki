@@ -47,6 +47,12 @@ Para la implementación y pruebas es necesario la generación de código, para e
 Tras haber terminado el desarrollo del módulo y haber creado la batería de pruebas, se procede a `mergear` con la rama `main` para ello uno de los integrantes del grupo crea un `Pull request` ([Pull request para la iteracion 4](https://github.com/AgustinESI/ISOFT2-2022-C02/pull/25)), donde se puede visualizar todos los respectivos `commits` de la iteración en cuestión. Estos `Pull request` siempre son aceptados por Agustín Sánchez (coordinador del grupo)
 
 ## Experiencia
+En general, la experiencia entre todos ha sido muy buena. Desde el primer momento hubo muy buen feeling por parte de todos, y nos ha sido muy fácil trabajar en equipo, y nadie se ha sentido desplazado en ningún momento. 
+
+Todos hemos respondido con las tareas que nos asignamos, realizando cada fase de la iteración por parejas, excepto la de pruebas, donde hemos participado todos. Podemos afirmar que nadie se quedaba atrás nunca, pues sí algo no entendía algún compañero le explicaba como debía hacerse,
+y si alguien se atascaba, rápido otro le echaba una mano. 
+
+Resumiendo, todos, en general, hemos sido muy participativos y no ha habido ningún problema interno, debido probablemente, al buen ambiente que se ha respirado desde un primer momento. 
 
 # Individual
 Opinión personal del laboratorio.
