@@ -4,7 +4,7 @@ En este apartado se comentará la experiencia a nivel de grupo y a nivel individ
 
 ## Nota (Justificación)
 
-Tras una conversación con todo los participantes del grupo se ha llegado a la conclusión que la nota que deberíamos obtener es de `XX`, porque pensamos que el nivel y calidad de trabajo es muy alto, y esto se demuestra con la gran trazabilidad que tenemos, la cantidad de documentación clara y bien estructurada.
+Tras una conversación con todo los participantes del grupo se ha llegado a la conclusión que la nota que deberíamos obtener es de `8,75`, porque pensamos que el nivel y calidad de trabajo es muy alto, y esto se demuestra con la gran trazabilidad que tenemos, la cantidad de documentación clara y bien estructurada.
 
 ## Trazabilidad
 
@@ -64,7 +64,7 @@ El laboratorio se hace un poco tedioso, no resulta difícil si se tiene conocimi
 
 Lo que me ha dado entender este laboratorio es como se deberían realizar las cosas, pero entiendo que esto es más aplicable para un proyecto que se acaba de iniciar, para proyectos que llevan años creados en los que probablemente trabajemos apagando fuegos, me cuesta ver como se puede aplicar esta metodología de trabajo. Pese a todo en cómputo global la opinión del laboratorio es positiva, aunque solo he aprendido el procedimiento, al llevar 5 años trabajando en el sector se como se debe documentar en la wiki, se como se debe realizar la gestión de ramas, como se debe hacer uso de git y maven.
 
-Por lo tanto conforme a lo comentado anteriormente la nota que creo que merezco es entorno a `8,5`
+Por lo tanto conforme a lo comentado anteriormente la nota que creo que merezco es entorno a `9,25`
 ***
 
 ### Enrique Sánchez-Migallón Ochoa
