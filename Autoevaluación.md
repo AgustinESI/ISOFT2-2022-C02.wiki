@@ -65,6 +65,10 @@ Lo que me ha dado entender este laboratorio es como se deberían realizar las co
 ### Carlos Ordoño Moraleda
 ***
 ### Daniel Machuca Archidona
+
+Este laboratorio es un poco largo y tedioso en mi opinión, no me ha parecido nada difícil si lo llevas al día y los compañeros nos coordinamos para hacer las cosas que tocan cuando toca hacerlas. Lo malo, a mi parecer, es que se dedican demasiadas horas en hacer una simulación de como se trabajaría.
+
+Pero gracias a este laboratorio ahora se como se deben realizar las cosas en un proyecto, como es su planificación y el orden que se deben llevar de las cosas, aunque no creo que sea tan realista como nos lo presentan. He aprendido a usar gitHub correctamente y a usarlo de manera mas eficiente. El puntuaje del laboratorio es buena, los profesores pienso que son buenos y nos han facilitado el aprendizaje en todo momento. 
 ***
 ### Eduardo Yergas Amelkin
 ***
