@@ -4,7 +4,7 @@ En este apartado se comentará la experiencia a nivel de grupo y a nivel individ
 
 ## Nota (Justificación)
 
-Tras una conversación con todo los participantes del grupo se ha llegado a la conclusión que la nota que deberíamos obtener es de `8,75`, porque pensamos que el nivel y calidad de trabajo es muy alto, y esto se demuestra con la gran trazabilidad que tenemos, la cantidad de documentación clara y bien estructurada.
+Tras una conversación con todo los participantes del grupo se ha llegado a la conclusión que la nota que deberíamos obtener es de `9`, porque pensamos que el nivel y calidad de trabajo es muy alto, y esto se demuestra con la gran trazabilidad que tenemos, la cantidad de documentación clara y bien estructurada.
 
 ## Trazabilidad
 
