@@ -82,7 +82,7 @@ he sabido como proceder y después de enterarme, el resto de iteraciones han ido
 Pienso que he aportado al grupo pero que han habido otros que han aportado más. Aun así me he esforzado y he seguido el
 proyecto al día como todos los del grupo.
 
-En conclusión que es una buena forma de mostrarnos cómo se organizan los equipos de proyectos e intentaré quedarme con las cosas 
+En conclusión, creo que es una buena forma de mostrarnos cómo se organizan los equipos de proyectos e intentaré quedarme con las cosas 
 que hemos aprendido como grupo además de las partes prácticas. Mi única notación es el tiempo que hay que emplear en el laboratorio
 en general. Dicho todo esto creo que me debería sacar un 7.8 o así.
 ### Laurentiu Gheorghe Zlatar
