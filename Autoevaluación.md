@@ -93,3 +93,7 @@ En conclusión, creo que es una buena forma de mostrarnos cómo se organizan los
 que hemos aprendido como grupo además de las partes prácticas. Mi única notación es el tiempo que hay que emplear en el laboratorio
 en general. Dicho todo esto creo que me debería sacar un 8.
 ### Laurentiu Gheorghe Zlatar
+
+Para mí, el trabajo que hemos tenido que desarrollar a lo largo de la asignatura, no lo consideraría especialmente difícil sino, mas bien largo y laborioso. El trabajo que he tenido que ir realizando para terminar nuestro supuesto proyecto eran tareas que podían haberlas hecho cualquier persona, lo complicado ha sido la organización del equipo y el estar pendiente de cuándo subir las partes que le correspondía a cada uno.
+
+Además al ser 6 personas y cada uno de nosotros con sus asignaturas, trabajos, etc. Nos ha resultado bastante complicado coincidir para las reuniones aún así, creo que hemos sido capaces de gestionarnos bastante bien y sacar el proyecto en adelante. Dentro del equipo nos hemos ayudado bastante, ya que había gente más acostumbrada al software utilizado y han estado pendientes del resto para que todos pudiéramos participar por igual. Cabe mencionar el trabajo realizado por las personas a las que designamos como coordinador y secretario. Con todo esto, la nota que creo que me merezco es un `8`
