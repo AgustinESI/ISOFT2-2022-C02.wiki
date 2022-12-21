@@ -91,5 +91,5 @@ proyecto al día como todos los del grupo.
 
 En conclusión, creo que es una buena forma de mostrarnos cómo se organizan los equipos de proyectos e intentaré quedarme con las cosas 
 que hemos aprendido como grupo además de las partes prácticas. Mi única notación es el tiempo que hay que emplear en el laboratorio
-en general. Dicho todo esto creo que me debería sacar un 7.8 o así.
+en general. Dicho todo esto creo que me debería sacar un 8.
 ### Laurentiu Gheorghe Zlatar
