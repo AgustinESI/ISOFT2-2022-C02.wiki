@@ -75,5 +75,14 @@ Este laboratorio es un poco largo y tedioso en mi opinión, no me ha parecido na
 Pero gracias a este laboratorio ahora se como se deben realizar las cosas en un proyecto, como es su planificación y el orden que se deben llevar de las cosas, aunque no creo que sea tan realista como nos lo presentan. He aprendido a usar gitHub correctamente y a usarlo de manera mas eficiente. El puntuaje del laboratorio es buena, los profesores pienso que son buenos y nos han facilitado el aprendizaje en todo momento. 
 ***
 ### Eduardo Yergas Amelkin
-***
+Personalmente he sentido que el trabajo ha llevado más tiempo de lo que pienso que un laboratorio deberia llevar,
+quitándome tiempo de otras asignaturas. Ha habido ocasiones en las que estaba perdido pero gracias a mis compañeros 
+he sabido como proceder y después de enterarme, el resto de iteraciones han ido mejor.
+
+Pienso que he aportado al grupo pero que han habido otros que han aportado más. Aun así me he esforzado y he seguido el
+proyecto al día como todos los del grupo.
+
+En conclusión que es una buena forma de mostrarnos cómo se organizan los equipos de proyectos e intentaré quedarme con las cosas 
+que hemos aprendido como grupo además de las partes prácticas. Mi única notación es el tiempo que hay que emplear en el laboratorio
+en general. Dicho todo esto creo que me debería sacar un 7.8 o así.
 ### Laurentiu Gheorghe Zlatar
