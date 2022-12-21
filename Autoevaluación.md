@@ -80,6 +80,7 @@ En cuanto a la nota que creo que merezco, al a ver sido el Secretario del Grupo,
 Este laboratorio es un poco largo y tedioso en mi opinión, no me ha parecido nada difícil si lo llevas al día y los compañeros nos coordinamos para hacer las cosas que tocan cuando toca hacerlas. Lo malo, a mi parecer, es que se dedican demasiadas horas en hacer una simulación de como se trabajaría.
 
 Pero gracias a este laboratorio ahora se como se deben realizar las cosas en un proyecto, como es su planificación y el orden que se deben llevar de las cosas, aunque no creo que sea tan realista como nos lo presentan. He aprendido a usar gitHub correctamente y a usarlo de manera mas eficiente. El puntuaje del laboratorio es buena, los profesores pienso que son buenos y nos han facilitado el aprendizaje en todo momento. 
+En cuanto a la nota que considero que debo tener debe rondar el `8` ya que pienso que he trabajado bien, he realizado las cosas a tiempo y me he implicado en el correcto trabajo del grupo. Si es cierto que al principio no sabía muy bien qué hacer ni como hacer las cosas, pero en cuanto aprendí fue todo sobre ruedas. 
 ***
 ### Eduardo Yergas Amelkin
 Personalmente he sentido que el trabajo ha llevado más tiempo de lo que pienso que un laboratorio deberia llevar,
