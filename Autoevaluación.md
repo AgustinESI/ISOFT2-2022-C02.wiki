@@ -74,6 +74,13 @@ Destacar sobre todas las cosas, lo aprendido en cuanto al uso de Git, Maven, Jac
 En cuanto a la nota que creo que merezco, al a ver sido el Secretario del Grupo, pareja de trabajo de nuestro responsable, Agustín y haberme implicado en casi todos los procesos que ha requerido el proyecto, estando ahí en todo momento para mis compañeros, creo merecer un `8,75`.
 ***
 ### Carlos Ordoño Moraleda
+
+Para mi, el laboratorio de la asignatura no es, en absoluto, difícil. Sin embargo, si que creo que es largo, un poco lioso y, laborioso, podría decir que uno de los mejores laboratorios cursados, quizá, reduciendo un poco más las horas de trabajo. Como todo en esta vida, se sacan las cosas con esfuerzo y con trabajo, y este laboratorio es un muy buen ejemplo, con esfuerzo todo se puede.
+
+Tengo que destacar que yo, personalmente, he aprendido bastante con este laboratorio, y he descubierto una gran herramienta como es Git Hub, más bien, he aprendido a usarla relativamente bien, que espero que me sirva en mi día a día, de cara a mi futuro laboral. Siguiendo con los profesores de la asignatura, mi valoración es muy positiva, gran calidad humana, y en todo momento muy pendientes de todo, facilitando el trabajo y el aprendizaje. 
+
+La nota en cuestión que creo que merezco, debe rondar el '8', principalmente porque, a pesar de haber trabajado bastante, y haber realizado todo en el margen de tiempo correspondiente, otros compañeros han llevado más la voz cantante, y han realizado un gran trabajo, más allá de las entregas, como es enseñarnos todo lo que no llegásemos a comprender.
+Mencionar también el buen ambiente del grupo, y especialmente el trabajo realizado por todos, como un gran grupo que, a mi modo de ver, hemos sido; así como el trabajo del coordinador y del secretario.
 ***
 ### Daniel Machuca Archidona
 
