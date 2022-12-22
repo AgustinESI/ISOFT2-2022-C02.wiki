@@ -79,7 +79,7 @@ Para mi, el laboratorio de la asignatura no es, en absoluto, difícil. Sin embar
 
 Tengo que destacar que yo, personalmente, he aprendido bastante con este laboratorio, y he descubierto una gran herramienta como es Git Hub, más bien, he aprendido a usarla relativamente bien, que espero que me sirva en mi día a día, de cara a mi futuro laboral. Siguiendo con los profesores de la asignatura, mi valoración es muy positiva, gran calidad humana, y en todo momento muy pendientes de todo, facilitando el trabajo y el aprendizaje. 
 
-La nota en cuestión que creo que merezco, debe rondar el '8', principalmente porque, a pesar de haber trabajado bastante, y haber realizado todo en el margen de tiempo correspondiente, otros compañeros han llevado más la voz cantante, y han realizado un gran trabajo, más allá de las entregas, como es enseñarnos todo lo que no llegásemos a comprender.
+La nota en cuestión que creo que merezco, debe rondar el `8`, principalmente porque, a pesar de haber trabajado bastante, y haber realizado todo en el margen de tiempo correspondiente, otros compañeros han llevado más la voz cantante, y han realizado un gran trabajo, más allá de las entregas, como es enseñarnos todo lo que no llegásemos a comprender.
 Mencionar también el buen ambiente del grupo, y especialmente el trabajo realizado por todos, como un gran grupo que, a mi modo de ver, hemos sido; así como el trabajo del coordinador y del secretario.
 ***
 ### Daniel Machuca Archidona
